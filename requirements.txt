@@ -1,0 +1,12 @@
+kagglehub
+pandas
+matplotlib
+seaborn
+langchain-community
+langchain-openai
+langchain-chroma
+torch
+transformers
+gradio
+langchain-ollama
+langchain_postgres
